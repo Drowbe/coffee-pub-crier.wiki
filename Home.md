@@ -8,15 +8,33 @@ ability scores, conditions and death saves on the turn card. Crier requires
 [Coffee Pub Blacksmith](https://github.com/Drowbe/coffee-pub-blacksmith), which supplies the card
 themes, icons and sounds it draws on.
 
-![A Crier turn card: portrait, health bar, class and ability scores](https://raw.githubusercontent.com/Drowbe/coffee-pub-crier/master/documentation/assets/crier-screen-card-blue.webp)
+![A Crier turn card: portrait, health bar, ability scores, conditions and this turn's penalties](https://raw.githubusercontent.com/Drowbe/coffee-pub-crier/master/documentation/assets/crier-turn-full.webp)
 
 This page routes. Each section points at the document that answers the question rather than
 answering it here.
 
 ## Using Crier at the table
 
-Start with [getting started](userguide-getting-started): what appears the moment the
-module is enabled, who sees what, and the handful of settings worth changing first.
+Start with [getting started](userguide-getting-started) -- what appears the moment the
+module is enabled, and why the first cards of a fight wait for initiative.
+
+Then, by what you want to do:
+
+- [Turn cards](userguide-turn-cards) -- what is on a card, how it changes as a
+  character goes down, and the two layouts.
+- [Combat and round announcements](userguide-announcements) -- the cards that mark the
+  shape of a fight rather than a single turn.
+- [Themes, icons and wording](userguide-appearance) -- what the cards look like and
+  what they say.
+- [Sounds](userguide-sounds) -- the four sounds, and how to silence any of them.
+- [Settings](userguide-settings) -- every control, by its on-screen name.
+
+And by who you are:
+
+- [For players](userguide-player) -- what you see, and rolling a death save from your
+  card.
+- [For GMs](userguide-gm) -- deciding who sees what, hiding monster names, missed-turn
+  reminders, and which client posts.
 
 ## Working on Crier itself
 
