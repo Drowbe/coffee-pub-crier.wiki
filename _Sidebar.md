@@ -3,14 +3,14 @@
 - [Known issues](known-issues)
 
 ### User guides
+- [Getting started](userguide-getting-started)
+- [Turn cards](userguide-turn-cards)
 - [Announcements](userguide-announcements)
 - [Appearance](userguide-appearance)
-- [Getting started](userguide-getting-started)
-- [Gm](userguide-gm)
-- [Player](userguide-player)
-- [Settings](userguide-settings)
 - [Sounds](userguide-sounds)
-- [Turn cards](userguide-turn-cards)
+- [Player](userguide-player)
+- [GM](userguide-gm)
+- [Settings](userguide-settings)
 
 ### Architecture
 - [Crier](architecture-crier)
